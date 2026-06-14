@@ -1,0 +1,6 @@
+@NetApipro_HostAddress = http://localhost:5270
+
+GET {{NetApipro_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
